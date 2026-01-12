@@ -1,0 +1,46 @@
+{
+    "Home": {
+      "hero": {
+        "highlight": "BOOST",
+        "title1": "YOUR EMAIL",
+        "title2": "MARKETING RESULTS!",
+        "description": "We help B2C brands grow their email-attributed revenue",
+        "button": "BOOST YOUR RESULTS"
+      },
+      "brands": ["Levi", "Schneider", "AliExpress", "LaRoche", "PapaJohns", "KFC"],
+      "help": {
+        "title1": "WE ARE HERE",
+        "title2": "TO",
+        "highlight": "HELP",
+        "list": [
+          "Your email revenue is 20% or less",
+          "You need ideas to grow your email channel",
+          "You want expert help implementing strategies",
+          "Your competitors’ emails outperform yours",
+          "Email deliverability became a problem"
+        ]
+      },
+      "results": {
+        "title": "Proven",
+        "highlight": "Results",
+        "result": "Result",
+        "type": "Type",
+        "company": "Company",
+        "product": "Product",
+        "platform": "Platform",
+        "button": "LEARN MORE"
+      },
+      "subscribe": {
+        "title": "Subscribe to L.U.Y.E",
+        "subtitle": "Level Up Your Email Newsletter",
+        "text1": "We aim to level up your email marketing to world-class standards.",
+        "text2": "We share practical tips and real experience to help you improve email marketing.",
+        "text3": "Let's join forces and make your emails shine!",
+        "formTitle": "Subscribe",
+        "placeholder": "Your Email",
+        "button": "SUBSCRIBE",
+        "note": "Consent to receive emails"
+      }
+    }
+  }
+  
